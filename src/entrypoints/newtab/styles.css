@@ -1,0 +1,462 @@
+@import "tailwindcss";
+@import "@fontsource-variable/plus-jakarta-sans";
+@import "@fontsource-variable/space-grotesk";
+@import "@fontsource-variable/dm-sans";
+@import "@fontsource-variable/outfit";
+@import "@fontsource-variable/jetbrains-mono";
+@import "@fontsource-variable/fraunces";
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans Variable', 'DM Sans Variable', 'Outfit Variable', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-display: 'Space Grotesk Variable', 'Plus Jakarta Sans Variable', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --ts-font-sans: 'Plus Jakarta Sans Variable', 'DM Sans Variable', 'Outfit Variable', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --ts-font-display: 'Space Grotesk Variable', 'Plus Jakarta Sans Variable', 'Outfit Variable', system-ui, sans-serif;
+  --ts-font-editorial: 'Fraunces Variable', 'Fraunces', Georgia, serif;
+  --ts-font-mono: 'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  --ts-active-font: var(--ts-font-sans);
+
+  /* Balanced Shared Responsive Layout Tokens (spacious, cohesive, never stretched edge-to-edge) */
+  --ts-page-gutter: clamp(16px, 2.4vw, 36px);
+  --ts-header-max-w: clamp(1060px, 92vw, 1440px);
+  --ts-stage-max-w: clamp(900px, 78vw, 1240px);
+  --ts-workspace-max-w: clamp(960px, 86vw, 1440px);
+  --ts-nav-h: clamp(48px, 3.2vw, 54px);
+  --ts-nav-text: clamp(0.8125rem, 0.88vw, 0.875rem);
+  --ts-nav-icon: clamp(16px, 1.15vw, 18px);
+  --ts-avatar-size: clamp(34px, 2.3vw, 38px);
+  --ts-search-w: clamp(500px, 46vw, 760px);
+  --ts-search-h: clamp(52px, 3.6vw, 58px);
+  --ts-clock-xl: clamp(4.1rem, 5.6vw, 6.25rem);
+  --ts-clock-lg: clamp(3.3rem, 4.6vw, 5rem);
+  --ts-clock-md: clamp(2.5rem, 3.4vw, 3.6rem);
+  --ts-clock-sm: clamp(2rem, 2.6vw, 2.75rem);
+  --ts-greeting-size: clamp(1.2rem, 1.5vw, 1.6rem);
+  --ts-date-size: clamp(0.875rem, 1vw, 1.02rem);
+  --ts-dock-icon: clamp(46px, 3.2vw, 52px);
+  --ts-dock-glyph: clamp(24px, 1.7vw, 27px);
+  /* Balanced viewport-height-aware middle ground (with clean unobstructed top edge) */
+  --ts-hero-top-gap: clamp(82px, 16dvh, 178px);
+  --ts-hero-search-gap: clamp(26px, 4dvh, 44px);
+  --ts-dock-bottom-gap: clamp(20px, 3dvh, 36px);
+  --ts-surface-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.45);
+
+  /* Semantic Foreground Tokens */
+  --ts-fg-primary: #161926;
+  --ts-fg-secondary: #43485E;
+  --ts-fg-muted: #5D657A;
+  --ts-placeholder: #5D657A;
+  --ts-fg-icon: #353A4E;
+  --ts-text: #161926;
+  --ts-text-muted: #585F75;
+
+  /* Regional Hero Tokens (dynamically updated by Adaptive Appearance Engine) */
+  --ts-hero-fg: #141622;
+  --ts-hero-fg-muted: rgba(30, 33, 52, 0.78);
+  --ts-hero-text-shadow: 0 1px 12px rgba(255, 255, 255, 0.55);
+  --ts-hero-scrim: transparent;
+  --ts-hero-scrim-blur: 0px;
+
+  /* Semantic Surface Tokens */
+  --ts-surface: rgba(255, 255, 255, 0.90);
+  --ts-surface-primary: rgba(255, 255, 255, 0.90);
+  --ts-surface-secondary: rgba(248, 249, 252, 0.94);
+  --ts-surface-solid: #FFFFFF;
+  --ts-surface-elevated: #FFFFFF;
+  --ts-widget-surface: rgba(255, 255, 255, 0.90);
+  --ts-search-surface: rgba(255, 255, 255, 0.95);
+  --ts-nav-surface: rgba(255, 255, 255, 0.88);
+
+  /* Tooltip Tokens */
+  --ts-tooltip-bg: #161925;
+  --ts-tooltip-fg: #F8FAFC;
+  --ts-tooltip-border: rgba(255, 255, 255, 0.14);
+
+  /* Borders, Dividers & Refined Shadows */
+  --ts-border: rgba(18, 22, 38, 0.085);
+  --ts-divider: rgba(18, 22, 38, 0.07);
+  --ts-radius: 20px;
+  --ts-blur: 12px;
+  --ts-shadow-soft: 0 8px 24px -10px rgba(20, 24, 42, 0.10), 0 1px 3px rgba(20, 24, 42, 0.05);
+  --ts-shadow-elevated: 0 14px 36px -12px rgba(20, 24, 42, 0.14), 0 3px 10px -4px rgba(20, 24, 42, 0.06);
+  --ts-shadow-crisp: 0 2px 0 0 rgba(20, 24, 42, 0.07), 0 6px 16px -6px rgba(20, 24, 42, 0.06);
+
+  /* Accent & Interactive States */
+  --ts-primary: #E85D5D;
+  --ts-primary-fg: #FFFFFF;
+  --ts-accent: #6D5DF6;
+  --ts-accent-fg: #FFFFFF;
+  --ts-accent-soft: rgba(109, 93, 246, 0.14);
+  --ts-hover-surface: rgba(18, 22, 38, 0.055);
+  --ts-active-surface: rgba(18, 22, 38, 0.095);
+  --ts-focus-ring: #6D5DF6;
+  --ts-focus-ring-soft: rgba(109, 93, 246, 0.20);
+
+  /* Status Colors */
+  --ts-success: #059669;
+  --ts-warning: #D97706;
+  --ts-error: #DC2626;
+}
+
+[data-scheme="dark"] {
+  --ts-fg-primary: #F4F6FA;
+  --ts-fg-secondary: #CBD3E1;
+  --ts-fg-muted: #9BA7BE;
+  --ts-placeholder: #A4B0C6;
+  --ts-fg-icon: #DCE3F0;
+  --ts-text: #F4F6FA;
+  --ts-text-muted: #A1ACC2;
+
+  --ts-surface: rgba(22, 26, 39, 0.88);
+  --ts-surface-primary: rgba(22, 26, 39, 0.88);
+  --ts-surface-secondary: rgba(30, 35, 52, 0.92);
+  --ts-surface-solid: #191E2D;
+  --ts-surface-elevated: #191E2D;
+  --ts-widget-surface: rgba(22, 26, 39, 0.88);
+  --ts-search-surface: rgba(24, 29, 44, 0.94);
+  --ts-nav-surface: rgba(20, 24, 36, 0.86);
+
+  --ts-tooltip-bg: #F8FAFC;
+  --ts-tooltip-fg: #11131D;
+  --ts-tooltip-border: rgba(15, 23, 42, 0.14);
+
+  --ts-border: rgba(255, 255, 255, 0.11);
+  --ts-divider: rgba(255, 255, 255, 0.08);
+  --ts-shadow-soft: 0 10px 28px -12px rgba(0, 0, 0, 0.52), 0 1px 3px rgba(0, 0, 0, 0.30);
+  --ts-shadow-elevated: 0 18px 42px -14px rgba(0, 0, 0, 0.65), 0 4px 12px -4px rgba(0, 0, 0, 0.35);
+  --ts-shadow-crisp: 0 2px 0 0 rgba(0, 0, 0, 0.45), 0 6px 16px -6px rgba(0, 0, 0, 0.40);
+
+  --ts-hover-surface: rgba(255, 255, 255, 0.08);
+  --ts-active-surface: rgba(255, 255, 255, 0.13);
+  --ts-surface-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.07);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+  color: var(--ts-fg-primary);
+  font-family: var(--ts-active-font, var(--ts-font-sans));
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+.font-ts-space-grotesk { font-family: 'Space Grotesk Variable', 'Plus Jakarta Sans Variable', system-ui, sans-serif; }
+.font-ts-dm-sans { font-family: 'DM Sans Variable', 'Plus Jakarta Sans Variable', system-ui, sans-serif; }
+.font-ts-jakarta { font-family: 'Plus Jakarta Sans Variable', 'DM Sans Variable', system-ui, sans-serif; }
+.font-ts-outfit { font-family: 'Outfit Variable', 'Plus Jakarta Sans Variable', system-ui, sans-serif; }
+.font-ts-fraunces { font-family: var(--ts-font-editorial); }
+.font-ts-mono { font-family: var(--ts-font-mono); }
+
+/* ==========================================================================
+   Accessible, Non-Intrusive Focus & Form Control System
+   - Never renders duplicate inner rectangular outlines inside rounded shells
+   - Adapts focus ring color automatically via --ts-focus-ring
+   ========================================================================== */
+
+button:focus-visible,
+a:focus-visible,
+[role="button"]:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--ts-focus-ring);
+  outline-offset: 2px;
+}
+
+/* Native text inputs & selects use clean border/ring states instead of raw rectangular outlines */
+input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="color"]),
+textarea,
+select {
+  color: var(--ts-fg-primary);
+  outline: none;
+  transition: border-color 150ms ease, box-shadow 150ms ease, background-color 150ms ease;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--ts-placeholder, var(--ts-fg-muted));
+  opacity: 0.94;
+}
+
+/* Standalone form controls */
+.ts-input,
+.ts-textarea,
+.ts-select {
+  background-color: var(--ts-surface-secondary);
+  border: 1px solid var(--ts-border);
+  border-radius: 12px;
+  color: var(--ts-fg-primary);
+}
+
+.ts-input:hover,
+.ts-textarea:hover,
+.ts-select:hover {
+  border-color: color-mix(in srgb, var(--ts-fg-primary) 22%, transparent);
+}
+
+.ts-input:focus,
+.ts-textarea:focus,
+.ts-select:focus {
+  border-color: var(--ts-focus-ring);
+  box-shadow: 0 0 0 3px var(--ts-focus-ring-soft);
+  outline: none;
+}
+
+/* Embedded bare input inside composite containers (Search bar, Command Palette, Inline editors) */
+.ts-bare-input,
+.ts-bare-input:focus,
+.ts-bare-input:focus-visible {
+  border: 0 !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background: transparent;
+}
+
+/* Composite Search Bar outer focus shell */
+.ts-search-shell {
+  background-color: var(--ts-search-surface);
+  border: 1px solid var(--ts-border);
+  box-shadow: var(--ts-shadow-elevated);
+  transition: border-color 150ms ease, box-shadow 160ms ease, background-color 160ms ease;
+}
+
+.ts-search-shell:hover {
+  border-color: color-mix(in srgb, var(--ts-fg-primary) 18%, transparent);
+}
+
+.ts-search-shell:focus-within {
+  border-color: var(--ts-focus-ring);
+  box-shadow: 0 0 0 3px var(--ts-focus-ring-soft), var(--ts-shadow-elevated);
+}
+
+/* Consistent interactive hover/active surfaces (always readable on light & dark) */
+.ts-interactive {
+  color: var(--ts-fg-icon);
+  transition: background-color 140ms ease, color 140ms ease, transform 110ms ease, opacity 140ms ease;
+}
+
+.ts-interactive:hover {
+  background-color: var(--ts-hover-surface);
+  color: var(--ts-fg-primary);
+}
+
+.ts-interactive:active {
+  background-color: var(--ts-active-surface);
+  transform: scale(0.97);
+}
+
+.ts-menu-item {
+  color: var(--ts-fg-primary);
+  transition: background-color 120ms ease, color 120ms ease;
+}
+
+.ts-menu-item:hover {
+  background-color: var(--ts-hover-surface);
+}
+
+.ts-menu-item:active {
+  background-color: var(--ts-active-surface);
+}
+
+/* Select dropdown options inherit readable scheme surface */
+select option {
+  background-color: var(--ts-surface-elevated);
+  color: var(--ts-fg-primary);
+}
+
+/* Scrollbar refinement */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--ts-fg-muted) 32%, transparent);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: color-mix(in srgb, var(--ts-fg-muted) 52%, transparent);
+}
+
+/* GPU-friendly transform & opacity background keyframes (paused automatically when tab hidden or eco mode) */
+@keyframes ts-float-a {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(24px, -18px, 0) scale(1.035); }
+}
+
+@keyframes ts-float-b {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(-26px, 20px, 0) scale(0.965); }
+}
+
+@keyframes ts-float-c {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); }
+  50% { transform: translate3d(16px, 16px, 0) rotate(5deg); }
+}
+
+@keyframes ts-aurora-drift {
+  0%, 100% { transform: translate3d(-3%, 0, 0) scaleX(1); opacity: 0.72; }
+  50% { transform: translate3d(4%, -3%, 0) scaleX(1.06); opacity: 0.90; }
+}
+
+@keyframes ts-twinkle {
+  0%, 100% { opacity: 0.25; transform: scale(0.85); }
+  50% { opacity: 0.92; transform: scale(1.18); }
+}
+
+@keyframes ts-wave-slide {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(-3%, 12px, 0); }
+}
+
+.ts-anim-float-a {
+  animation: ts-float-a calc(20s / var(--ts-anim-speed, 1)) ease-in-out infinite;
+}
+.ts-anim-float-b {
+  animation: ts-float-b calc(24s / var(--ts-anim-speed, 1)) ease-in-out infinite;
+}
+.ts-anim-float-c {
+  animation: ts-float-c calc(28s / var(--ts-anim-speed, 1)) ease-in-out infinite;
+}
+.ts-anim-aurora {
+  animation: ts-aurora-drift calc(22s / var(--ts-anim-speed, 1)) ease-in-out infinite;
+}
+.ts-anim-wave {
+  animation: ts-wave-slide calc(18s / var(--ts-anim-speed, 1)) ease-in-out infinite;
+}
+.ts-anim-twinkle {
+  animation: ts-twinkle calc(5.5s / var(--ts-anim-speed, 1)) ease-in-out infinite;
+}
+
+.ts-anim-paused,
+.ts-anim-paused * {
+  animation-play-state: paused !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ts-anim-float-a,
+  .ts-anim-float-b,
+  .ts-anim-float-c,
+  .ts-anim-aurora,
+  .ts-anim-wave,
+  .ts-anim-twinkle {
+    animation: none !important;
+  }
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Subtle micro-interactions (transform & opacity only, zero layout shift) */
+.ts-card {
+  transition: transform 160ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 160ms ease,
+    border-color 150ms ease;
+}
+
+[data-hover-effects="true"] .ts-card:hover {
+  transform: translateY(-2px);
+}
+
+.ts-app-tile {
+  transition: transform 150ms cubic-bezier(0.22, 1, 0.36, 1), background-color 140ms ease;
+}
+
+.ts-app-tile:hover {
+  background-color: var(--ts-hover-surface);
+  transform: translateY(-2px);
+}
+
+.ts-app-tile:active {
+  transform: translateY(0) scale(0.97);
+}
+
+[data-dock-mag="true"] .ts-app-tile:hover {
+  transform: translateY(-4px) scale(1.05);
+}
+
+/* Edit Mode subtle dotted grid */
+.ts-edit-grid {
+  background-image: radial-gradient(color-mix(in srgb, var(--ts-accent) 28%, transparent) 1.2px, transparent 1.2px);
+  background-size: 24px 24px;
+}
+
+/* Tooltip fade animation */
+@keyframes ts-tooltip-in {
+  from { opacity: 0; transform: translate3d(0, 3px, 0) scale(0.98); }
+  to { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+}
+
+.ts-tooltip-enter {
+  animation: ts-tooltip-in 130ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Ultra-smooth GPU-composited popover surface & animation (zero animated blur, isolated containment) */
+@keyframes ts-popover-in {
+  from { opacity: 0; transform: translate3d(0, -6px, 0) scale(0.985); }
+  to { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+}
+
+.ts-popover-surface {
+  background-color: var(--ts-surface-elevated);
+  border-color: var(--ts-border);
+  box-shadow: var(--ts-shadow-elevated);
+  color: var(--ts-fg-primary);
+  contain: layout style paint;
+  animation: ts-popover-in 150ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Subtle lightweight clock digit transition (fires only when minute/second changes) */
+@keyframes ts-digit-tick {
+  from { opacity: 0.72; transform: translate3d(0, 2px, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+.ts-digit-tick {
+  display: inline-block;
+  animation: ts-digit-tick 180ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Short viewport height adaptation (1024x600, 1280x720, split windows) */
+@media (max-height: 760px) {
+  :root {
+    --ts-hero-top-gap: clamp(54px, 10.5dvh, 96px);
+    --ts-hero-search-gap: clamp(16px, 2.6dvh, 26px);
+    --ts-dock-bottom-gap: clamp(12px, 2dvh, 20px);
+    --ts-clock-xl: clamp(3.5rem, 5vw, 4.9rem);
+  }
+}
+
+/* Global descender-safe truncation (prevents clipping g, y, p, q, j & Bangla/multilingual scripts) */
+.truncate {
+  line-height: max(1.38, 1em);
+  padding-bottom: 1px;
+}
+
+/* Hide scrollbars cleanly where horizontal nav scrolls on tight widths */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

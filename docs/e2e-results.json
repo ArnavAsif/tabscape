@@ -1,0 +1,229 @@
+{
+  "version": "2.8.0",
+  "startedAt": "2026-12-29T13:22:05.462Z",
+  "extensionId": "nohomfocbclhdlbkhngaolamobmkhpba",
+  "checks": [
+    {
+      "name": "Manifest V3 OAuth & Identity configuration (v2.8.0)",
+      "passed": true,
+      "detail": "Client ID & 3 OIDC scopes verified; chrome.runtime.id=nohomfocbclhdlbkhngaolamobmkhpba"
+    },
+    {
+      "name": "New Tab override, exact \"New Tab\" title & fast cold render (v2.8.0)",
+      "passed": true,
+      "detail": "title=\"New Tab\"; rendered Immersive Home in 332 ms via chrome://newtab"
+    },
+    {
+      "name": "Immersive single-viewport composition, zero fake weather, zero emojis & focus audit",
+      "passed": true,
+      "detail": "0px scroll overflow, authentic Google & 8 brand SVGs, clean \"Set your location\" weather, no auto-focus"
+    },
+    {
+      "name": "Dual-Edge Text Accordion Nav, 11 Cached Live Themes (33x Switch Memory Check) & Per-Tab Immersive",
+      "passed": true,
+      "detail": "Left+Right hover activation, single shared panel, 5 text accordions, all 11 live themes animated & captured, heap 14.69→9.62 MB"
+    },
+    {
+      "name": "Google Quick Access, 27-App Launcher, Pinning & Account Popover",
+      "passed": true,
+      "detail": "27 official apps + 27 SVGs, 8 default favorites, zero auto-focus, mutual popover exclusivity, honest account popover"
+    },
+    {
+      "name": "Edge Navigation on-demand panels (Weather & Tasks)",
+      "passed": true,
+      "detail": "Weather shows clean Set-Location UI; Tasks panel expands and persists tasks smoothly"
+    },
+    {
+      "name": "Experience Mode switching (Immersive -> Workspace -> Immersive) & Spaces",
+      "passed": true,
+      "detail": "Switched seamlessly between Immersive and Bento Workspace modes"
+    },
+    {
+      "name": "Adaptive Background Matrix + Custom Image & Video (IndexedDB)",
+      "passed": true,
+      "detail": "All 7 background tests adapted cleanly; protective scrim=rgba(252, 253, 255, 0.24)"
+    },
+    {
+      "name": "Persistence across Chromium restart",
+      "passed": true,
+      "detail": "Profile, pinned Google favorites (9), and IndexedDB custom video restored cleanly after restart"
+    },
+    {
+      "name": "Responsive matrix (1024x600–3840x2160 & ultrawide) & Zoom (80%–200%)",
+      "passed": true,
+      "detail": "Zero overflow across all 11 viewports and 7 zoom levels"
+    },
+    {
+      "name": "Cross-tab sync across 20 concurrent tabs",
+      "passed": true,
+      "detail": "Theme change in Tab 1 synced automatically to Tab 20"
+    },
+    {
+      "name": "Zero console/runtime errors",
+      "passed": true,
+      "detail": "Clean console across full v2.8.0 validation suite"
+    }
+  ],
+  "backgroundMatrix": [
+    {
+      "case": "Pure White",
+      "scheme": "dark",
+      "heroFg": "#111524",
+      "passed": true
+    },
+    {
+      "case": "Pure Black",
+      "scheme": "dark",
+      "heroFg": "#F8FAFC",
+      "passed": true
+    },
+    {
+      "case": "Bright Yellow",
+      "scheme": "dark",
+      "heroFg": "#111524",
+      "passed": true
+    },
+    {
+      "case": "Deep Blue",
+      "scheme": "dark",
+      "heroFg": "#F8FAFC",
+      "passed": true
+    },
+    {
+      "case": "Saturated Red",
+      "scheme": "dark",
+      "heroFg": "#F8FAFC",
+      "passed": true
+    },
+    {
+      "case": "Split Bright/Dark PNG",
+      "mixedContrast": true,
+      "scheme": "dark",
+      "heroFg": "#111524",
+      "heroShadow": "0 2px 20px rgba(255, 255, 255, 0.78), 0 1px 3px rgba(255, 255, 255, 0.72)",
+      "heroScrim": "rgba(252, 253, 255, 0.24)",
+      "passed": true
+    }
+  ],
+  "responsive": [
+    {
+      "viewport": "1024x600",
+      "horizontalOverflowPx": 0,
+      "passed": true
+    },
+    {
+      "viewport": "1024x768",
+      "horizontalOverflowPx": 0,
+      "passed": true
+    },
+    {
+      "viewport": "1280x720",
+      "horizontalOverflowPx": 0,
+      "passed": true
+    },
+    {
+      "viewport": "1366x768",
+      "horizontalOverflowPx": 0,
+      "passed": true
+    },
+    {
+      "viewport": "1440x900",
+      "horizontalOverflowPx": 0,
+      "passed": true
+    },
+    {
+      "viewport": "1536x864",
+      "horizontalOverflowPx": 0,
+      "passed": true
+    },
+    {
+      "viewport": "1600x900",
+      "horizontalOverflowPx": 0,
+      "passed": true
+    },
+    {
+      "viewport": "1920x1080",
+      "horizontalOverflowPx": 0,
+      "passed": true
+    },
+    {
+      "viewport": "2560x1440",
+      "horizontalOverflowPx": 0,
+      "passed": true
+    },
+    {
+      "viewport": "3440x1440",
+      "horizontalOverflowPx": 0,
+      "passed": true
+    },
+    {
+      "viewport": "3840x2160",
+      "horizontalOverflowPx": 0,
+      "passed": true
+    }
+  ],
+  "zoom": [
+    {
+      "zoomPct": 80,
+      "horizontalOverflowPx": 0,
+      "passed": true
+    },
+    {
+      "zoomPct": 90,
+      "horizontalOverflowPx": 0,
+      "passed": true
+    },
+    {
+      "zoomPct": 100,
+      "horizontalOverflowPx": 0,
+      "passed": true
+    },
+    {
+      "zoomPct": 110,
+      "horizontalOverflowPx": 0,
+      "passed": true
+    },
+    {
+      "zoomPct": 125,
+      "horizontalOverflowPx": 0,
+      "passed": true
+    },
+    {
+      "zoomPct": 150,
+      "horizontalOverflowPx": 0,
+      "passed": true
+    },
+    {
+      "zoomPct": 200,
+      "horizontalOverflowPx": 0,
+      "passed": true
+    }
+  ],
+  "multiTab": [
+    {
+      "openTabs": 1,
+      "batchOpenMs": 0,
+      "activeTabJsHeapMb": 11.1
+    },
+    {
+      "openTabs": 5,
+      "batchOpenMs": 926,
+      "activeTabJsHeapMb": 15.97
+    },
+    {
+      "openTabs": 10,
+      "batchOpenMs": 1154,
+      "activeTabJsHeapMb": 26.54
+    },
+    {
+      "openTabs": 20,
+      "batchOpenMs": 2702,
+      "activeTabJsHeapMb": 70.08
+    }
+  ],
+  "errors": [],
+  "themeSwitchHeap": {
+    "beforeMb": 14.69,
+    "after33SwitchesMb": 9.62
+  }
+}
